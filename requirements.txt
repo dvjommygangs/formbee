@@ -1,0 +1,2 @@
+# No external dependencies - uses Python stdlib only
+# Run: python app.py
